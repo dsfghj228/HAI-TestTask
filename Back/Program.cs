@@ -10,8 +10,11 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi;
 using Hellang.Middleware.ProblemDetails;
 using Microsoft.AspNetCore.Mvc;
+using Aspire.Hosting;
 
 var builder = WebApplication.CreateBuilder(args);
+
+builder.AddServiceDefaults();
 
 builder.Services.AddProblemDetails(o =>
     {
