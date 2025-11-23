@@ -18,6 +18,7 @@
 ## Используемые технологии
 
 ### Backend
+
 - **ASP.NET Core** – для создания REST API
 - **PostgreSQL** – база данных
 - **Entity Framework Core** – ORM для работы с базой данных
@@ -26,6 +27,7 @@
 - **AutoMapper** – для маппинга DTO и сущностей
 
 ### Frontend
+
 - **React** с **TypeScript** – для создания клиентской части
 - **Axios** – для работы с API
 - **Tailwind CSS** – для стилизации интерфейса
@@ -34,13 +36,29 @@
 
 ## Запуск проекта
 
+### Локально:
 ### Backend
-   ```bash
+
+```bash
    cd Back
    dotnet run
 ```
 ### Frontend
+
 ```bash
    cd front
    npm start
+```
+
+### Через Aspire
+```bash
+   cd Aspire
+   cd AppHost
+   dotnet run
+```
+
+или 
+
+```bash
+   dotnet run --project Aspire/AppHost/AppHost.csproj
 ```
